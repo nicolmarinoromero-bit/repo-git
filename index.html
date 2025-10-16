@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Estudiante</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body>
+    <form action="registroe.php" method="POST">
+        <div class="contenedor">
+                <h2>Registro Estudiante</h2>
+                <div class="input-container">
+                    <input type="text" id="nombreEstudiante" name="nombreEstudiante" placeholder="Nombre" required>
+                </div>
+<br>
+                <div class="input-container">
+                    <input type="text" name="apellidoEstudiante" placeholder="Apellido" required>
+                </div>
+
+                <div class="input-container">
+                    <input type="int" name="documentoEstudiante" placeholder="Documento" required>
+                </div>
+
+                <div class="input-container">
+                    <label for="tipo">Tipo de documento</label>
+                    <select class="form-select" id="estado" name="tipoDocEstudiante" required>
+                        <option value="0">Seleccionar...</option>
+                        <option value="1">CC</option>
+                        <option value="2">TI</option>
+                        <option value="3">NIP</option>
+                        <option value="4">CE</option>
+                        <option value="5">RC</option>
+                    </select>
+                </div>
+
+                <div class="input-container">
+                    <label for="telefonoEstudiante">Teléfono:</label>
+                    <input type="number" id="telefonoEstudiante" name="telefonoEstudiante" placeholder="Teléfono" required maxlength="10">
+                </div>
+
+                <div class="input-container">
+                    <label for="curso">Curso</label>
+                    <select class="form-select" id="estado" name="cursoEstudiante" required>
+                        <option value="0">Seleccionar...</option>
+                        <option value="203">203</option>
+                        <option value="301">301</option>
+                        <option value="302">302</option>
+                        <option value="303">303</option>
+                        <option value="401">401</option>
+                        <option value="402">402</option>
+                        <option value="403">403</option>
+                        <option value="501">501</option>
+                        <option value="502">502</option>
+                        <option value="503">503</option>
+                        <option value="601">601</option>
+                        <option value="602">602</option>
+                        <option value="603">603</option>
+                        <option value="701">701</option>
+                        <option value="702">702</option>
+                        <option value="703">703</option>
+                        <option value="801">801</option>
+                        <option value="802">802</option>
+                        <option value="803">803</option>
+                        <option value="901">901</option>
+                        <option value="902">902</option>
+                        <option value="903">903</option>
+                        <option value="1001">1001</option>
+                        <option value="1002">1002</option>
+                        <option value="1003">1003</option>
+                        <option value="1101">1101</option>
+                        <option value="1102">1102</option>
+                        <option value="1103">1103</option>
+                    </select>
+                </div>
+                <div class="input-container">
+                <label for="estado">Estado</label>
+                <select class="form-select" id="estado" name="estadoEstudiante" required>
+                    <option value="0">Seleccionar...</option>
+                    <option value="1">Activo</option>
+                </select>
+                </div>
+                <div class="input-container">
+                    <input type="text" name="usuarioEstudiante" placeholder="Usuario" required>
+                </div>
+
+                <div class="input-container">
+                    <input type="password" name="contrasenaEstudiante" placeholder="Contraseña" required>
+                </div>
+                <button type="submit" name="registrar">Registrar</button>
+            <br><br>
+            <center>
+                <div class="options">
+                    <a href="../../App/Vista/Logine.php">Ya tengo cuenta</a>
+                    <br><br>
+                    <a href="../../App/Vista/menup.php">Menu</a>
+                </div>
+            </center>
+        </div>
+    </form>
+</body>
+</html>
